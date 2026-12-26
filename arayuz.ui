@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1100</width>
+    <height>750</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Roket Yer İstasyonu</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="anaLayout">
+    <item>
+     <layout class="QHBoxLayout" name="ustBar">
+      <item>
+       <widget class="QLabel" name="t_port">
+        <property name="text">
+         <string>Port</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QComboBox" name="cmbPort">
+        <item>
+         <property name="text">
+          <string>COM3</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>COM4</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>COM5</string>
+         </property>
+        </item>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="t_baud">
+        <property name="text">
+         <string>Baud</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QComboBox" name="cmbBaud">
+        <item>
+         <property name="text">
+          <string>9600</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>19200</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>115200</string>
+         </property>
+        </item>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnYenile">
+        <property name="text">
+         <string>Portları yenile</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnBaglan">
+        <property name="text">
+         <string>Bağlan</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnBaslat">
+        <property name="text">
+         <string>Başlat</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnDurdur">
+        <property name="text">
+         <string>Durdur</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="lblDurum">
+        <property name="text">
+         <string>Bağlı değil</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="ortaBar">
+      <item>
+       <layout class="QVBoxLayout" name="solPanel">
+        <item>
+         <widget class="QGroupBox" name="grpRoket">
+          <property name="title">
+           <string>Roket</string>
+          </property>
+          <layout class="QGridLayout" name="g_grpRoket">
+           <item row="0" column="0">
+            <widget class="QLabel" name="t_lblIrtifa">
+             <property name="text">
+              <string>İrtifa (m)</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="1">
+            <widget class="QLabel" name="lblIrtifa">
+             <property name="text">
+              <string>---</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QLabel" name="t_lblHiz">
+             <property name="text">
+              <string>Hız (m/s)</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QLabel" name="lblHiz">
+             <property name="text">
+              <string>---</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="0">
+            <widget class="QLabel" name="t_lblBasinc">
+             <property name="text">
+              <string>Basınç (hPa)</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="1">
+            <widget class="QLabel" name="lblBasinc">
+             <property name="text">
+              <string>---</string>
+             </property>
+            </widget>
+           </item>
+           <item row="3" column="0">
+            <widget class="QLabel" name="t_lblEnlem">
+             <property name="text">
+              <string>Enlem</string>
+             </property>
+            </widget>
+           </item>
+           <item row="3" column="1">
+            <widget class="QLabel" name="lblEnlem">
+             <property name="text">
+              <string>---</string>
+             </property>
+            </widget>
+           </item>
+           <item row="4" column="0">
+            <widget class="QLabel" name="t_lblBoylam">
+             <property name="text">
+              <string>Boylam</string>
+             </property>
+            </widget>
+           </item>
+           <item row="4" column="1">
+            <widget class="QLabel" name="lblBoylam">
+             <property name="text">
+              <string>---</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QGroupBox" name="grpGorev">
+          <property name="title">
+           <string>Görev yükü</string>
+          </property>
+          <layout class="QGridLayout" name="g_grpGorev">
+           <item row="0" column="0">
+            <widget class="QLabel" name="t_lblGyIrtifa">
+             <property name="text">
+              <string>İrtifa (m)</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="1">
+            <widget class="QLabel" name="lblGyIrtifa">
+             <property name="text">
+              <string>---</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="QLabel" name="t_lblGyBasinc">
+             <property name="text">
+              <string>Basınç (hPa)</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="QLabel" name="lblGyBasinc">
+             <property name="text">
+              <string>---</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="0">
+            <widget class="QLabel" name="t_lblGyEnlem">
+             <property name="text">
+              <string>Enlem</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="1">
+            <widget class="QLabel" name="lblGyEnlem">
+             <property name="text">
+              <string>---</string>
+             </property>
+            </widget>
+           </item>
+           <item row="3" column="0">
+            <widget class="QLabel" name="t_lblGyBoylam">
+             <property name="text">
+              <string>Boylam</string>
+             </property>
+            </widget>
+           </item>
+           <item row="3" column="1">
+            <widget class="QLabel" name="lblGyBoylam">
+             <property name="text">
+              <string>---</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <layout class="QVBoxLayout" name="sagPanel">
+        <item>
+         <widget class="PlotWidget" name="grafikIrtifa">
+          <property name="minimumSize">
+           <size>
+            <width>500</width>
+            <height>220</height>
+           </size>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QFrame" name="haritaAlani">
+          <property name="minimumSize">
+           <size>
+            <width>500</width>
+            <height>220</height>
+           </size>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::StyledPanel</enum>
+          </property>
+          <layout class="QVBoxLayout" name="haritaLayout">
+           <item>
+            <widget class="QLabel" name="lblHarita">
+             <property name="text">
+              <string>Harita: roket konumu</string>
+             </property>
+             <property name="alignment">
+              <set>Qt::AlignCenter</set>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="altBar">
+      <item>
+       <widget class="QGroupBox" name="grpGelen">
+        <property name="title">
+         <string>Gelen veri</string>
+        </property>
+        <layout class="QVBoxLayout" name="v_grpGelen">
+         <item>
+          <widget class="QPlainTextEdit" name="txtGelen">
+           <property name="readOnly">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item>
+       <widget class="QGroupBox" name="grpGiden">
+        <property name="title">
+         <string>Giden veri</string>
+        </property>
+        <layout class="QVBoxLayout" name="v_grpGiden">
+         <item>
+          <widget class="QPlainTextEdit" name="txtGiden">
+           <property name="readOnly">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <layout class="QHBoxLayout" name="gonderBar">
+           <item>
+            <widget class="QLineEdit" name="txtKomut">
+             <property name="placeholderText">
+              <string>Komut yaz</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btnGonder">
+             <property name="text">
+              <string>Gönder</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+        </layout>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>PlotWidget</class>
+   <extends>QGraphicsView</extends>
+   <header>pyqtgraph</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>
